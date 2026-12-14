@@ -1,0 +1,35 @@
+{
+ "county": {
+  "tracts": 108,
+  "tracts_TractLOWI_equals_C17002_008E": 108,
+  "county_TractLOWI": 291867,
+  "county_C17002_008E_at_or_above_200pct": 291867,
+  "county_C17002_001E_poverty_universe": 423298,
+  "county_under_200pct": 131431,
+  "county_under_200pct_share_of_universe_pct": 31.0,
+  "county_POP2020": 448229,
+  "TractLOWI_share_of_population_pct": 65.1,
+  "corr_TractLOWI_share_vs_poverty_rate": -0.75,
+  "corr_under200_share_vs_poverty_rate": 0.75,
+  "corr_TractLOWI_share_vs_median_family_income": 0.72,
+  "max_abs_dev_published_LALOWI_vs_proportional_allocation": 2.09
+ },
+ "national": {
+  "sram_tracts": 84119,
+  "status_counts": {
+   "TractLOWI blank": 14,
+   "exact match (Connecticut tract code)": 879,
+   "exact match (tract ID)": 83226
+  },
+  "exact_matches": 84105,
+  "mismatches": 0,
+  "connecticut_ambiguous_tract_codes": 0,
+  "matched_sum_TractLOWI": 234624868,
+  "matched_sum_C17002_008E": 234624868,
+  "matched_poverty_universe": 327003302,
+  "matched_true_under_200pct": 92378434,
+  "matched_true_under_200pct_share_pct": 28.3,
+  "tracts_TractLOWI_above_POP2020": 3151,
+  "of_which_exact_match": 3151
+ }
+}

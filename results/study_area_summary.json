@@ -1,0 +1,884 @@
+{
+ "county": {
+  "tracts": 108,
+  "pop2020": 448229,
+  "urban_tracts": 94,
+  "rural_tracts": 14,
+  "rural_pop_share_pct": 7.9,
+  "under200_share_of_universe_pct": 31.0
+ },
+ "subregions": {
+  "South Coast": {
+   "tracts": 52,
+   "pop2020": 208358,
+   "pop_share_pct": 46.5,
+   "under200_share_of_universe_pct": 26.3,
+   "corrected_burden_share_pct": {
+    "SD 1/10": 44.8,
+    "DD 1/10": 52.2,
+    "SD 0.5/10": 40.9,
+    "DD 0.5/10": 39.3,
+    "SD 1/20": 46.5,
+    "DD 1/20": 53.8
+   }
+  },
+  "Santa Maria Valley": {
+   "tracts": 32,
+   "pop2020": 153924,
+   "pop_share_pct": 34.3,
+   "under200_share_of_universe_pct": 38.3,
+   "corrected_burden_share_pct": {
+    "SD 1/10": 28.0,
+    "DD 1/10": 28.8,
+    "SD 0.5/10": 44.1,
+    "DD 0.5/10": 45.5,
+    "SD 1/20": 28.8,
+    "DD 1/20": 29.8
+   }
+  },
+  "Lompoc Valley": {
+   "tracts": 15,
+   "pop2020": 60694,
+   "pop_share_pct": 13.5,
+   "under200_share_of_universe_pct": 32.4,
+   "corrected_burden_share_pct": {
+    "SD 1/10": 7.6,
+    "DD 1/10": 7.9,
+    "SD 0.5/10": 8.8,
+    "DD 0.5/10": 9.9,
+    "SD 1/20": 7.3,
+    "DD 1/20": 6.0
+   }
+  },
+  "Santa Ynez Valley": {
+   "tracts": 7,
+   "pop2020": 24130,
+   "pop_share_pct": 5.4,
+   "under200_share_of_universe_pct": 18.5,
+   "corrected_burden_share_pct": {
+    "SD 1/10": 16.8,
+    "DD 1/10": 10.0,
+    "SD 0.5/10": 5.8,
+    "DD 0.5/10": 5.0,
+    "SD 1/20": 17.4,
+    "DD 1/20": 10.2
+   }
+  },
+  "Cuyama Valley": {
+   "tracts": 1,
+   "pop2020": 1120,
+   "pop_share_pct": 0.2,
+   "under200_share_of_universe_pct": 36.5,
+   "corrected_burden_share_pct": {
+    "SD 1/10": 2.8,
+    "DD 1/10": 1.0,
+    "SD 0.5/10": 0.4,
+    "DD 0.5/10": 0.3,
+    "SD 1/20": 0.0,
+    "DD 1/20": 0.2
+   }
+  },
+  "Channel Islands": {
+   "tracts": 1,
+   "pop2020": 3,
+   "pop_share_pct": 0.0,
+   "under200_share_of_universe_pct": 100.0,
+   "corrected_burden_share_pct": {
+    "SD 1/10": 0.1,
+    "DD 1/10": 0.0,
+    "SD 0.5/10": 0.0,
+    "DD 0.5/10": 0.0,
+    "SD 1/20": 0.1,
+    "DD 1/20": 0.0
+   }
+  }
+ },
+ "rural_max_burden_share_pct": 4.0,
+ "tract_details": {
+  "1.01": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "Eastern Goleta Valley CDP",
+   "under200_share_of_universe_pct": 25.0,
+   "median_family_income": 140089,
+   "median_family_income_rank": 36
+  },
+  "1.02": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 25.5,
+   "median_family_income": 149570,
+   "median_family_income_rank": 27
+  },
+  "1.03": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 14.1,
+   "median_family_income": 250001,
+   "median_family_income_rank": 1
+  },
+  "2.01": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 14.7,
+   "median_family_income": 207315,
+   "median_family_income_rank": 8
+  },
+  "2.02": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 27.4,
+   "median_family_income": 185536,
+   "median_family_income_rank": 12
+  },
+  "3.01": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 48.4,
+   "median_family_income": 65524,
+   "median_family_income_rank": 90
+  },
+  "3.02": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 24.8,
+   "median_family_income": 108203,
+   "median_family_income_rank": 59
+  },
+  "4": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 8.6,
+   "median_family_income": 194952,
+   "median_family_income_rank": 9
+  },
+  "5.01": {
+   "place": "Mission Canyon CDP",
+   "places_within": "Mission Canyon CDP",
+   "under200_share_of_universe_pct": 9.7,
+   "median_family_income": 230536,
+   "median_family_income_rank": 6
+  },
+  "5.02": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 11.9,
+   "median_family_income": 162619,
+   "median_family_income_rank": 21
+  },
+  "6": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 12.8,
+   "median_family_income": 194496,
+   "median_family_income_rank": 10
+  },
+  "7": {
+   "place": "Montecito CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 17.0,
+   "median_family_income": 165917,
+   "median_family_income_rank": 19
+  },
+  "8.01": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 24.4,
+   "median_family_income": 106111,
+   "median_family_income_rank": 62
+  },
+  "8.05": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 36.3,
+   "median_family_income": 147386,
+   "median_family_income_rank": 28
+  },
+  "8.06": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 45.8,
+   "median_family_income": 61903,
+   "median_family_income_rank": 92
+  },
+  "9": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 41.9,
+   "median_family_income": 78478,
+   "median_family_income_rank": 80
+  },
+  "10.01": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 45.4,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  },
+  "10.02": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 37.1,
+   "median_family_income": 79115,
+   "median_family_income_rank": 79
+  },
+  "11.01": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 28.5,
+   "median_family_income": 110476,
+   "median_family_income_rank": 58
+  },
+  "11.02": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 48.1,
+   "median_family_income": 76000,
+   "median_family_income_rank": 81
+  },
+  "12.03": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 30.0,
+   "median_family_income": 234271,
+   "median_family_income_rank": 5
+  },
+  "12.06": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 36.7,
+   "median_family_income": 86898,
+   "median_family_income_rank": 72
+  },
+  "12.08": {
+   "place": "Santa Barbara city",
+   "places_within": "Santa Barbara city",
+   "under200_share_of_universe_pct": 29.8,
+   "median_family_income": 185048,
+   "median_family_income_rank": 13
+  },
+  "13.06": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 12.3,
+   "median_family_income": 210378,
+   "median_family_income_rank": 7
+  },
+  "13.07": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 16.7,
+   "median_family_income": 184625,
+   "median_family_income_rank": 14
+  },
+  "13.08": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 17.9,
+   "median_family_income": 184087,
+   "median_family_income_rank": 15
+  },
+  "14.03": {
+   "place": "Montecito CDP",
+   "places_within": "Montecito CDP",
+   "under200_share_of_universe_pct": 13.7,
+   "median_family_income": 152167,
+   "median_family_income_rank": 26
+  },
+  "14.04": {
+   "place": "Montecito CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 9.9,
+   "median_family_income": 250001,
+   "median_family_income_rank": 1
+  },
+  "15": {
+   "place": "Montecito CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 16.6,
+   "median_family_income": 250001,
+   "median_family_income_rank": 1
+  },
+  "16.01": {
+   "place": "Carpinteria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 23.4,
+   "median_family_income": 140000,
+   "median_family_income_rank": 38
+  },
+  "16.04": {
+   "place": "Carpinteria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 19.9,
+   "median_family_income": 134417,
+   "median_family_income_rank": 42
+  },
+  "17.04": {
+   "place": "Carpinteria city",
+   "places_within": "Carpinteria city",
+   "under200_share_of_universe_pct": 11.5,
+   "median_family_income": 111758,
+   "median_family_income_rank": 56
+  },
+  "17.06": {
+   "place": "Toro Canyon CDP",
+   "places_within": "Summerland CDP; Toro Canyon CDP",
+   "under200_share_of_universe_pct": 17.6,
+   "median_family_income": 141379,
+   "median_family_income_rank": 34
+  },
+  "18": {
+   "place": "outside any place",
+   "places_within": "Cuyama CDP; New Cuyama CDP",
+   "under200_share_of_universe_pct": 36.5,
+   "median_family_income": 90909,
+   "median_family_income_rank": 69
+  },
+  "19.05": {
+   "place": "outside any place",
+   "places_within": "Ballard CDP; Los Olivos CDP",
+   "under200_share_of_universe_pct": 16.9,
+   "median_family_income": 164662,
+   "median_family_income_rank": 20
+  },
+  "19.07": {
+   "place": "outside any place",
+   "places_within": "",
+   "under200_share_of_universe_pct": 15.5,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  },
+  "19.08": {
+   "place": "Santa Ynez CDP",
+   "places_within": "Santa Ynez CDP",
+   "under200_share_of_universe_pct": 21.3,
+   "median_family_income": 153095,
+   "median_family_income_rank": 25
+  },
+  "19.09": {
+   "place": "Solvang city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 13.4,
+   "median_family_income": 146618,
+   "median_family_income_rank": 29
+  },
+  "19.10": {
+   "place": "Solvang city",
+   "places_within": "Solvang city",
+   "under200_share_of_universe_pct": 27.1,
+   "median_family_income": 145208,
+   "median_family_income_rank": 32
+  },
+  "19.11": {
+   "place": "outside any place",
+   "places_within": "Los Alamos CDP",
+   "under200_share_of_universe_pct": 17.6,
+   "median_family_income": 140417,
+   "median_family_income_rank": 35
+  },
+  "19.12": {
+   "place": "Buellton city",
+   "places_within": "Buellton city",
+   "under200_share_of_universe_pct": 16.7,
+   "median_family_income": 125625,
+   "median_family_income_rank": 48
+  },
+  "20.05": {
+   "place": "Orcutt CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 23.5,
+   "median_family_income": 140061,
+   "median_family_income_rank": 37
+  },
+  "20.06": {
+   "place": "outside any place",
+   "places_within": "Garey CDP; Sisquoc CDP",
+   "under200_share_of_universe_pct": 12.1,
+   "median_family_income": 184063,
+   "median_family_income_rank": 16
+  },
+  "20.08": {
+   "place": "Orcutt CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 7.8,
+   "median_family_income": 138571,
+   "median_family_income_rank": 41
+  },
+  "20.09": {
+   "place": "Orcutt CDP",
+   "places_within": "Orcutt CDP",
+   "under200_share_of_universe_pct": 41.9,
+   "median_family_income": 114722,
+   "median_family_income_rank": 54
+  },
+  "20.10": {
+   "place": "Orcutt CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 15.5,
+   "median_family_income": 120089,
+   "median_family_income_rank": 50
+  },
+  "20.11": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 28.9,
+   "median_family_income": 115441,
+   "median_family_income_rank": 52
+  },
+  "20.12": {
+   "place": "Orcutt CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 19.0,
+   "median_family_income": 124853,
+   "median_family_income_rank": 49
+  },
+  "20.13": {
+   "place": "Orcutt CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 10.5,
+   "median_family_income": 130139,
+   "median_family_income_rank": 44
+  },
+  "20.14": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 23.6,
+   "median_family_income": 160495,
+   "median_family_income_rank": 22
+  },
+  "20.15": {
+   "place": "Orcutt CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 22.6,
+   "median_family_income": 127569,
+   "median_family_income_rank": 46
+  },
+  "21.01": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 32.6,
+   "median_family_income": 85101,
+   "median_family_income_rank": 75
+  },
+  "21.02": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 26.8,
+   "median_family_income": 83452,
+   "median_family_income_rank": 77
+  },
+  "21.03": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 49.4,
+   "median_family_income": 67667,
+   "median_family_income_rank": 87
+  },
+  "22.05": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 53.9,
+   "median_family_income": 66138,
+   "median_family_income_rank": 89
+  },
+  "22.06": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 37.5,
+   "median_family_income": 69010,
+   "median_family_income_rank": 86
+  },
+  "22.09": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 50.8,
+   "median_family_income": 85347,
+   "median_family_income_rank": 74
+  },
+  "22.10": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 31.9,
+   "median_family_income": 102852,
+   "median_family_income_rank": 65
+  },
+  "22.11": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 29.1,
+   "median_family_income": 106340,
+   "median_family_income_rank": 61
+  },
+  "23.03": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 50.3,
+   "median_family_income": 66146,
+   "median_family_income_rank": 88
+  },
+  "23.04": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 71.8,
+   "median_family_income": 50893,
+   "median_family_income_rank": 97
+  },
+  "23.07": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 30.6,
+   "median_family_income": 110873,
+   "median_family_income_rank": 57
+  },
+  "23.08": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 11.5,
+   "median_family_income": 107500,
+   "median_family_income_rank": 60
+  },
+  "23.09": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 42.2,
+   "median_family_income": 84063,
+   "median_family_income_rank": 76
+  },
+  "23.10": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 46.8,
+   "median_family_income": 89659,
+   "median_family_income_rank": 70
+  },
+  "24.05": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 55.3,
+   "median_family_income": 58723,
+   "median_family_income_rank": 94
+  },
+  "24.06": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 76.2,
+   "median_family_income": 41458,
+   "median_family_income_rank": 100
+  },
+  "24.07": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 80.9,
+   "median_family_income": 47167,
+   "median_family_income_rank": 98
+  },
+  "24.08": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 69.5,
+   "median_family_income": 44554,
+   "median_family_income_rank": 99
+  },
+  "24.09": {
+   "place": "Santa Maria city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 26.7,
+   "median_family_income": 105938,
+   "median_family_income_rank": 63
+  },
+  "24.10": {
+   "place": "Santa Maria city",
+   "places_within": "Santa Maria city",
+   "under200_share_of_universe_pct": 40.4,
+   "median_family_income": 70696,
+   "median_family_income_rank": 85
+  },
+  "25.03": {
+   "place": "outside any place",
+   "places_within": "Casmalia CDP",
+   "under200_share_of_universe_pct": 48.4,
+   "median_family_income": 72500,
+   "median_family_income_rank": 84
+  },
+  "25.04": {
+   "place": "Guadalupe city",
+   "places_within": "Guadalupe city",
+   "under200_share_of_universe_pct": 53.9,
+   "median_family_income": 65345,
+   "median_family_income_rank": 91
+  },
+  "27.03": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 38.6,
+   "median_family_income": 85677,
+   "median_family_income_rank": 73
+  },
+  "27.05": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 48.3,
+   "median_family_income": 54911,
+   "median_family_income_rank": 95
+  },
+  "27.06": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 49.7,
+   "median_family_income": 52455,
+   "median_family_income_rank": 96
+  },
+  "27.07": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 31.5,
+   "median_family_income": 95313,
+   "median_family_income_rank": 66
+  },
+  "27.08": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 24.4,
+   "median_family_income": 115058,
+   "median_family_income_rank": 53
+  },
+  "27.09": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 55.4,
+   "median_family_income": 60855,
+   "median_family_income_rank": 93
+  },
+  "27.10": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 39.8,
+   "median_family_income": 72984,
+   "median_family_income_rank": 83
+  },
+  "28.02": {
+   "place": "Lompoc city",
+   "places_within": "Lompoc city",
+   "under200_share_of_universe_pct": 37.3,
+   "median_family_income": 92442,
+   "median_family_income_rank": 67
+  },
+  "28.06": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 22.4,
+   "median_family_income": 113854,
+   "median_family_income_rank": 55
+  },
+  "28.08": {
+   "place": "Vandenberg Village CDP",
+   "places_within": "Vandenberg Village CDP",
+   "under200_share_of_universe_pct": 11.6,
+   "median_family_income": 131971,
+   "median_family_income_rank": 43
+  },
+  "28.09": {
+   "place": "outside any place",
+   "places_within": "Mission Hills CDP",
+   "under200_share_of_universe_pct": 19.8,
+   "median_family_income": 129940,
+   "median_family_income_rank": 45
+  },
+  "29.06": {
+   "place": "Goleta city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 6.5,
+   "median_family_income": 158875,
+   "median_family_income_rank": 23
+  },
+  "29.07": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 8.5,
+   "median_family_income": 235417,
+   "median_family_income_rank": 4
+  },
+  "29.09": {
+   "place": "Goleta city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 14.8,
+   "median_family_income": 138977,
+   "median_family_income_rank": 39
+  },
+  "29.13": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 19.4,
+   "median_family_income": 154659,
+   "median_family_income_rank": 24
+  },
+  "29.14": {
+   "place": "Goleta city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 14.3,
+   "median_family_income": 169099,
+   "median_family_income_rank": 17
+  },
+  "29.24": {
+   "place": "Isla Vista CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 82.8,
+   "median_family_income": 73182,
+   "median_family_income_rank": 82
+  },
+  "29.26": {
+   "place": "Isla Vista CDP",
+   "places_within": "Isla Vista CDP",
+   "under200_share_of_universe_pct": 89.9,
+   "median_family_income": 2499,
+   "median_family_income_rank": 101
+  },
+  "29.32": {
+   "place": "outside any place",
+   "places_within": "",
+   "under200_share_of_universe_pct": 26.0,
+   "median_family_income": 138690,
+   "median_family_income_rank": 40
+  },
+  "29.33": {
+   "place": "University of California-Santa Barbara CDP",
+   "places_within": "Goleta city",
+   "under200_share_of_universe_pct": 26.4,
+   "median_family_income": 145750,
+   "median_family_income_rank": 31
+  },
+  "29.34": {
+   "place": "Goleta city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 22.4,
+   "median_family_income": 146161,
+   "median_family_income_rank": 30
+  },
+  "29.35": {
+   "place": "Goleta city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 26.4,
+   "median_family_income": 102893,
+   "median_family_income_rank": 64
+  },
+  "29.36": {
+   "place": "Isla Vista CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 74.4,
+   "median_family_income": 80907,
+   "median_family_income_rank": 78
+  },
+  "29.37": {
+   "place": "outside any place",
+   "places_within": "",
+   "under200_share_of_universe_pct": 21.0,
+   "median_family_income": 118958,
+   "median_family_income_rank": 51
+  },
+  "30.01": {
+   "place": "Goleta city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 27.0,
+   "median_family_income": 92250,
+   "median_family_income_rank": 68
+  },
+  "30.04": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 14.2,
+   "median_family_income": 166736,
+   "median_family_income_rank": 18
+  },
+  "30.05": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 16.7,
+   "median_family_income": 143750,
+   "median_family_income_rank": 33
+  },
+  "30.07": {
+   "place": "Eastern Goleta Valley CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 8.6,
+   "median_family_income": 185983,
+   "median_family_income_rank": 11
+  },
+  "31.02": {
+   "place": "outside any place",
+   "places_within": "",
+   "under200_share_of_universe_pct": 13.7,
+   "median_family_income": 125785,
+   "median_family_income_rank": 47
+  },
+  "9800": {
+   "place": "Santa Barbara city",
+   "places_within": "",
+   "under200_share_of_universe_pct": NaN,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  },
+  "9801": {
+   "place": "outside any place",
+   "places_within": "",
+   "under200_share_of_universe_pct": 100.0,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  },
+  "9802": {
+   "place": "Vandenberg AFB CDP",
+   "places_within": "Vandenberg AFB CDP",
+   "under200_share_of_universe_pct": 21.2,
+   "median_family_income": 87986,
+   "median_family_income_rank": 71
+  },
+  "9803": {
+   "place": "University of California-Santa Barbara CDP",
+   "places_within": "University of California-Santa Barbara CDP",
+   "under200_share_of_universe_pct": 70.2,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  },
+  "9804": {
+   "place": "Lompoc city",
+   "places_within": "",
+   "under200_share_of_universe_pct": 0.0,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  },
+  "9805": {
+   "place": "Vandenberg AFB CDP",
+   "places_within": "",
+   "under200_share_of_universe_pct": 0.0,
+   "median_family_income": null,
+   "median_family_income_rank": null
+  }
+ },
+ "published_persistent_dropped_after_correction": {
+  "tracts": [
+   "5.01",
+   "13.06",
+   "15",
+   "17.04",
+   "20.08",
+   "28.08",
+   "29.06",
+   "29.07",
+   "30.07"
+  ],
+  "n": 9,
+  "under200_share_range_pct": [
+   6.5,
+   16.6
+  ],
+  "places": [
+   "Mission Canyon CDP",
+   "Santa Barbara city",
+   "Montecito CDP",
+   "Carpinteria city",
+   "Orcutt CDP",
+   "Vandenberg Village CDP",
+   "Goleta city",
+   "Eastern Goleta Valley CDP",
+   "Eastern Goleta Valley CDP"
+  ]
+ }
+}

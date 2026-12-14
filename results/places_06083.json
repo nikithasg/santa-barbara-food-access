@@ -1,0 +1,266 @@
+[
+ {
+  "name": "Taft city",
+  "lon": -119.4241938,
+  "lat": 35.126696,
+  "type": "city"
+ },
+ {
+  "name": "Grover Beach city",
+  "lon": -120.6196642,
+  "lat": 35.1208877,
+  "type": "city"
+ },
+ {
+  "name": "Pismo Beach city",
+  "lon": -120.6738743,
+  "lat": 35.1531734,
+  "type": "city"
+ },
+ {
+  "name": "Arroyo Grande city",
+  "lon": -120.5845327,
+  "lat": 35.1241492,
+  "type": "city"
+ },
+ {
+  "name": "Buellton city",
+  "lon": -120.1942368,
+  "lat": 34.6154975,
+  "type": "city"
+ },
+ {
+  "name": "Carpinteria city",
+  "lon": -119.5007588,
+  "lat": 34.385234,
+  "type": "city"
+ },
+ {
+  "name": "Guadalupe city",
+  "lon": -120.5731271,
+  "lat": 34.9649289,
+  "type": "city"
+ },
+ {
+  "name": "Solvang city",
+  "lon": -120.1396803,
+  "lat": 34.5937578,
+  "type": "city"
+ },
+ {
+  "name": "Goleta city",
+  "lon": -119.8589464,
+  "lat": 34.4354411,
+  "type": "city"
+ },
+ {
+  "name": "Lompoc city",
+  "lon": -120.470837,
+  "lat": 34.6626889,
+  "type": "city"
+ },
+ {
+  "name": "Santa Barbara city",
+  "lon": -119.7129545,
+  "lat": 34.4006009,
+  "type": "city"
+ },
+ {
+  "name": "Santa Maria city",
+  "lon": -120.443559,
+  "lat": 34.9330764,
+  "type": "city"
+ },
+ {
+  "name": "Maricopa city",
+  "lon": -119.406605,
+  "lat": 35.050942,
+  "type": "city"
+ },
+ {
+  "name": "Avila Beach CDP",
+  "lon": -120.7207571,
+  "lat": 35.1993549,
+  "type": "CDP"
+ },
+ {
+  "name": "Ballard CDP",
+  "lon": -120.1109886,
+  "lat": 34.6399477,
+  "type": "CDP"
+ },
+ {
+  "name": "Blacklake CDP",
+  "lon": -120.538642,
+  "lat": 35.0496895,
+  "type": "CDP"
+ },
+ {
+  "name": "Casmalia CDP",
+  "lon": -120.5310443,
+  "lat": 34.8377987,
+  "type": "CDP"
+ },
+ {
+  "name": "Cuyama CDP",
+  "lon": -119.6148797,
+  "lat": 34.9310567,
+  "type": "CDP"
+ },
+ {
+  "name": "Eastern Goleta Valley CDP",
+  "lon": -119.7854766,
+  "lat": 34.4439133,
+  "type": "CDP"
+ },
+ {
+  "name": "Fellows CDP",
+  "lon": -119.5472109,
+  "lat": 35.1779287,
+  "type": "CDP"
+ },
+ {
+  "name": "Ford City CDP",
+  "lon": -119.4584001,
+  "lat": 35.1647352,
+  "type": "CDP"
+ },
+ {
+  "name": "Garey CDP",
+  "lon": -120.3137504,
+  "lat": 34.8858212,
+  "type": "CDP"
+ },
+ {
+  "name": "Isla Vista CDP",
+  "lon": -119.8606574,
+  "lat": 34.412179,
+  "type": "CDP"
+ },
+ {
+  "name": "Callender CDP",
+  "lon": -120.5759076,
+  "lat": 35.0479717,
+  "type": "CDP"
+ },
+ {
+  "name": "Los Alamos CDP",
+  "lon": -120.2745961,
+  "lat": 34.7418033,
+  "type": "CDP"
+ },
+ {
+  "name": "Los Berros CDP",
+  "lon": -120.5450358,
+  "lat": 35.0809068,
+  "type": "CDP"
+ },
+ {
+  "name": "Los Olivos CDP",
+  "lon": -120.1174358,
+  "lat": 34.6615061,
+  "type": "CDP"
+ },
+ {
+  "name": "Mission Canyon CDP",
+  "lon": -119.7169892,
+  "lat": 34.4562519,
+  "type": "CDP"
+ },
+ {
+  "name": "Mission Hills CDP",
+  "lon": -120.4397498,
+  "lat": 34.6887795,
+  "type": "CDP"
+ },
+ {
+  "name": "Montecito CDP",
+  "lon": -119.6331167,
+  "lat": 34.4186422,
+  "type": "CDP"
+ },
+ {
+  "name": "New Cuyama CDP",
+  "lon": -119.6820182,
+  "lat": 34.9430572,
+  "type": "CDP"
+ },
+ {
+  "name": "Nipomo CDP",
+  "lon": -120.4977565,
+  "lat": 35.0306599,
+  "type": "CDP"
+ },
+ {
+  "name": "Orcutt CDP",
+  "lon": -120.4216836,
+  "lat": 34.8692353,
+  "type": "CDP"
+ },
+ {
+  "name": "Santa Ynez CDP",
+  "lon": -120.0963551,
+  "lat": 34.6174568,
+  "type": "CDP"
+ },
+ {
+  "name": "Oceano CDP",
+  "lon": -120.608217,
+  "lat": 35.1016077,
+  "type": "CDP"
+ },
+ {
+  "name": "Sisquoc CDP",
+  "lon": -120.2943946,
+  "lat": 34.8618175,
+  "type": "CDP"
+ },
+ {
+  "name": "South Taft CDP",
+  "lon": -119.4575004,
+  "lat": 35.1293084,
+  "type": "CDP"
+ },
+ {
+  "name": "Summerland CDP",
+  "lon": -119.5874939,
+  "lat": 34.4171823,
+  "type": "CDP"
+ },
+ {
+  "name": "Taft Heights CDP",
+  "lon": -119.4711401,
+  "lat": 35.1337502,
+  "type": "CDP"
+ },
+ {
+  "name": "Toro Canyon CDP",
+  "lon": -119.5607287,
+  "lat": 34.423004,
+  "type": "CDP"
+ },
+ {
+  "name": "University of California-Santa Barbara CDP",
+  "lon": -119.8509598,
+  "lat": 34.4183146,
+  "type": "CDP"
+ },
+ {
+  "name": "Vandenberg AFB CDP",
+  "lon": -120.5064673,
+  "lat": 34.7279857,
+  "type": "CDP"
+ },
+ {
+  "name": "Vandenberg Village CDP",
+  "lon": -120.4619329,
+  "lat": 34.71174,
+  "type": "CDP"
+ },
+ {
+  "name": "Woodlands CDP",
+  "lon": -120.5523934,
+  "lat": 35.0288731,
+  "type": "CDP"
+ }
+]

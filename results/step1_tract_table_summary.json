@@ -1,0 +1,7 @@
+{
+ "tracts": 108,
+ "urban": 94,
+ "rural": 14,
+ "population_2020": 448229,
+ "output": "data/processed/tracts_06083.csv"
+}
