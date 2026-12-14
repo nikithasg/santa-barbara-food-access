@@ -386,7 +386,7 @@ def table_t3():
                      fmt(100 * float(INCL[t]["inclusion_frequency"]), 0),
                      fmt(AREA["tract_details"][t]["under200_share_of_universe_pct"])])
     table("Table 3.", "Persistent tracts (on all six lists) and the stable core (selected in at least 95 percent of uncertainty draws).",
-          ["Tract", "Place of population center", "Subregion", "Lists (of six)", "Compromise list",
+          ["Tract", "Place of population center", "Subregion", "Lists (of six)", "Selected",
            "Draws selected (%)", "Below 2× poverty (%)"],
           rows, [0.5, 1.5, 1.15, 0.6, 0.95, 0.7, 0.75],
           note="*Note:* Places are 2020 Census places containing the tract's 2020 center of population. \"Below 2× poverty\" is the "
@@ -567,9 +567,6 @@ for r in p.runs:
     r.bold = True
 for key, gap in (("AUTHOR", 4), ("AFFILIATION", 4), ("DATE", 40)):
     p = para(front[key], size=12, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=gap, line=1.2)
-    if key in ("AUTHOR", "AFFILIATION"):
-        for r in p.runs:
-            r.font.highlight_color = WD_COLOR_INDEX.YELLOW  # to be filled in
 p = para("**Abstract**", size=12, align=WD_ALIGN_PARAGRAPH.LEFT, space_after=4, line=1.2)
 para(front["ABSTRACT"], size=11, space_after=10, line=1.3)
 para(f"**Keywords:** {front['KEYWORDS'].replace(';', ',')}", size=11, space_after=0, line=1.3)
