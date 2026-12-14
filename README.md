@@ -21,7 +21,7 @@ across definitions (minimax relative regret).
 - A compromise list limits the worst shortfall to **11.3 percent**, against **27.6 percent** for the best
   single-definition list. The advantage holds in 98.6 percent of 500 simulations of ACS sampling error,
   but list membership does not: only **9** tracts are selected in at least 95 percent of draws.
-- Every compromise list of 27 tracts is entirely urban. The federal rural thresholds give rural tracts at
+- Every count-based compromise list of 27 tracts is entirely urban. The federal rural thresholds give rural tracts at
   most 4.0 percent of any definition's burden.
 
 ## Repository layout

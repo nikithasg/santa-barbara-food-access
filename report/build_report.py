@@ -442,7 +442,7 @@ def table_a2():
           ["*k*", "Persistent tracts", "Tracts on at least one list", "Compromise: worst shortfall (%)",
            "Best single list: worst shortfall (%)", "Sum of six: worst shortfall (%)", "Rural tracts on compromise list"],
           rows, [0.45, 0.8, 0.85, 0.95, 1.35, 0.95, 0.95],
-          note=f"*Note:* Persistence counts here include ties at the *k*th value and exclude tracts with zero burden. "
+          note=f"*Note:* Persistence counts here include ties at the *k*th value and exclude tracts with zero burden, so the *k* = 27 row reports 52 tracts on at least one list rather than the 50 in Section 5.2. "
                f"Reduced universe ({ru['tracts']} tracts; excludes {', '.join(ru['excluded'])}): at *k* = 27, {ru['27']['persistent']} "
                f"persistent tracts, SD-to-DD shortfall at 1/10 of {fmt(ru['27']['sd_to_dd_1_10_shortfall_pct'])} percent, compromise "
                f"worst shortfall {fmt(ru['27']['compromise_worst_pct'])} percent; at *k* = 26, {ru['26']['persistent']}, "
