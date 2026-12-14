@@ -360,7 +360,7 @@ def table_t1():
 def table_t2():
     S = COR["single_list_summary_27"]
     mm = COR["minimax"]["27"]
-    rows = [[nm, fmt(S[nm]["worst_pct"]), S[nm]["worst_definition"], fmt(S[nm]["mean_pct"]),
+    rows = [[nm, fmt(S[nm]["worst_pct"] + 1e-9), S[nm]["worst_definition"], fmt(S[nm]["mean_pct"]),
              str(mm["shared_with_single_lists"][nm]), str(S[nm]["rural_tracts"])] for nm in NAMES]
     rows.append(["Sum of six burdens", fmt(mm["sum_rule_worst_pct"]), mm["sum_rule_worst_definition"], fmt(mm["sum_rule_mean_pct"]),
                  str(mm["sum_rule_shared_with_minimax"]), str(mm["sum_rule_rural_tracts"])])
